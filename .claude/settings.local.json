@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git --version)",
+      "Bash(where gh *)",
+      "Bash(where git *)",
+      "Bash(touch test.txt)",
+      "Bash(rm test.txt)",
+      "Read(//c//**)",
+      "Bash(touch /tmp/testfile)",
+      "Read(//tmp/**)"
+    ]
+  }
+}
